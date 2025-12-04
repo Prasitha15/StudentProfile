@@ -1,0 +1,13 @@
+.App {
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  padding: 20px;
+}
+
+.active-nav-link {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}

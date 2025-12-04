@@ -1,0 +1,31 @@
+.about-page {
+  padding: 20px;
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.MuiAvatar-root {
+  transition: transform 0.3s ease;
+}
+
+.MuiAvatar-root:hover {
+  transform: scale(1.05);
+}
+
+.MuiCard-root {
+  transition: transform 0.3s ease;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-5px);
+}
