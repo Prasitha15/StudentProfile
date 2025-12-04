@@ -1,3 +1,9 @@
+# STUDENT PROFILE STATUS
+I have created a student profile with home , profile and update form.
+Changes: navigation , addition of clear button in update form, validation alert (Completed before pushing)
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
